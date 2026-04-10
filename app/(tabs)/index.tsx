@@ -19,7 +19,7 @@ export default function LandingScreen() {
       {/* Top Bar */}
       <View style={styles.topBar}>
         <TouchableOpacity><Text style={styles.icon}>🔍</Text></TouchableOpacity>
-        <TouchableOpacity>
+        <TouchableOpacity onPress={() => router.push('/cart')}>
           <View>
             <Text style={styles.icon}>🛒</Text>
             <View style={styles.dot} />
